@@ -1,0 +1,256 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>BREAK FREE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="bg"></div>
+
+    <!-- REGISTER -->
+
+    <section
+        id="registerScreen"
+        class="screen active"
+    >
+
+        <div class="card registerCard">
+
+            <div class="logo">
+                BF
+            </div>
+
+            <h1>
+                BREAK FREE
+            </h1>
+
+            <p class="subtitle">
+                Измени себя за 30 дней
+            </p>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Введите имя"
+            >
+
+            <input
+                type="number"
+                id="ageInput"
+                placeholder="Возраст 16-120"
+            >
+
+            <button id="registerBtn">
+                ПРОДОЛЖИТЬ
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- START -->
+
+    <section
+        id="startScreen"
+        class="screen"
+    >
+
+        <div class="card startCard">
+
+            <div class="smallBadge">
+                НОВАЯ ЖИЗНЬ
+            </div>
+
+            <h1 id="helloText"></h1>
+
+            <p class="mainText">
+
+                Готов ли ты победить
+                привычку, которая
+                управляет твоей жизнью?
+
+            </p>
+
+            <div class="stats">
+
+                <div class="statBox">
+
+                    <h2>30</h2>
+
+                    <p>Дней</p>
+
+                </div>
+
+                <div class="statBox">
+
+                    <h2>10</h2>
+
+                    <p>Категорий</p>
+
+                </div>
+
+                <div class="statBox">
+
+                    <h2>∞</h2>
+
+                    <p>Мотивации</p>
+
+                </div>
+
+            </div>
+
+            <button id="startBtn">
+                НАЧАТЬ ПУТЬ
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CATEGORIES -->
+
+    <section
+        id="categoryScreen"
+        class="screen"
+    >
+
+        <div class="topTitle">
+
+            <h1>
+                Выберите зависимость
+            </h1>
+
+            <p>
+                Начните путь к новой версии себя
+            </p>
+
+        </div>
+
+        <div class="categories">
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Телефон')"
+            >
+                📱 Телефон
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('TikTok')"
+            >
+                🎵 TikTok
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Курение')"
+            >
+                🚬 Курение
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Алкоголь')"
+            >
+                🍺 Алкоголь
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Игры')"
+            >
+                🎮 Игры
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Энергетики')"
+            >
+                ⚡ Энергетики
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Сладкое')"
+            >
+                🍫 Сладкое
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Лень')"
+            >
+                😴 Лень
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Прокрастинация')"
+            >
+                ⏳ Прокрастинация
+            </div>
+
+            <div
+                class="category"
+                onclick="chooseAddiction('Поздний сон')"
+            >
+                🌙 Поздний сон
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TASKS -->
+
+    <section
+        id="tasksScreen"
+        class="screen"
+    >
+
+        <div class="tasksHeader">
+
+            <div>
+
+                <h1 id="taskTitle"></h1>
+
+                <p>
+                    Маленькие шаги меняют жизнь
+                </p>
+
+            </div>
+
+            <button
+                class="backBtn"
+                onclick="backToCategories()"
+            >
+                Назад
+            </button>
+
+        </div>
+
+        <div
+            class="tasksContainer"
+            id="tasksContainer"
+        ></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
